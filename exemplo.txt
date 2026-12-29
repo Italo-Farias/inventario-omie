@@ -1,0 +1,4 @@
+Código;Descrição;EAN;Saldo físico
+EX01;Item de exemplo A;;12
+EX02;Item de exemplo B;;0
+EX03;Item de exemplo C;;10
